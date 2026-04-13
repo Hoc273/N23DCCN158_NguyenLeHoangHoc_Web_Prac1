@@ -12,7 +12,9 @@ export default function BlogCard({ post }) {
                     className="bg-indigo-600 text-white px-3 py-1 rounded text-sm">
                     Read More
                 </a>
+
             </div>
+            
         </div>
     );
 }
